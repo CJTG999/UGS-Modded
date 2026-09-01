@@ -1,3 +1,7 @@
+# "a toast to gaming and fuck lightspeed"
+![pizza](/md-images/pizza.jpg)
+
+
 # How to get 2,608 games for stupid people
 *(now for even stupider people who can’t code for their life)*
 
