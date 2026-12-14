@@ -30,6 +30,8 @@
 8. On the left, press **New** then **File**
 9. Name it `games.js` (no quotes)
 
+![5](/md-images/5.png/)
+
 ## Step 5: Add Code
 10. In that new file, go [here](#), copy all of it, and paste it in `games.js`
 11. In `index.html`, go [here](#), copy all of it, and paste it
@@ -53,9 +55,6 @@
 
 ## Done
 This is how you run the game. HTMLPortal, upload, select file, play.
-
-
-![5](/md-images/5.png/)
 
 > ⚠️ **YOU CANNOT BOOKMARK GAMES**
 
