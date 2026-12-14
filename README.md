@@ -17,19 +17,18 @@
 4. Make a new program named whatever you want, but make sure **HTML > HTML** is selected
 
 ![2](/md-images/2.png/)
+![3](/md-images/3.png/)
 
 ## Step 3: Configure Settings
 5. In the program, click the **settings gear** on the left
 6. Scroll down and **uncheck** "Use Block Coding"
 7. Hit **save** (above the code space) and **reload** the page
 
-![3](/md-images/3.png/)
+![4](/md-images/4.png/)
 
 ## Step 4: Create `games.js`
 8. On the left, press **New** then **File**
 9. Name it `games.js` (no quotes)
-
-![4](/md-images/4.png/)
 
 ## Step 5: Add Code
 10. In that new file, go [here](#), copy all of it, and paste it in `games.js`
